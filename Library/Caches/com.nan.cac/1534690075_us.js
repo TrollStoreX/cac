@@ -3,9 +3,9 @@
   "id": 1534690075,
   "bundle": "tech.baye.placeholder",
   "name": "DAMA - Auto Redact Privacy",
-  "version": "26.12.4",
-  "version_id": 898141701,
-  "version_release_timestamp": "2026-12-19T05:27:11Z",
+  "version": "26.12.5",
+  "version_id": 898409750,
+  "version_release_timestamp": "2026-12-22T02:16:51Z",
   "price": null,
-  "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/92/5c/56925c6a-4f8d-60ee-bc87-24f8d1dc4b31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/b0/b5/9bb0b591-6969-49a1-707e-3edf5fe1143f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"
 }
